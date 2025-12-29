@@ -20,47 +20,10 @@
     <h2 class="m">люблю їсти пельмені піцу суші</h2>
     <h2 class="z">у мене є сестра маряна</h2>
     <footer>
-        <!-- Підвал з додатковою інформацією та підписом автора -->
+        <h1>робив я це на github</h1>
       
     </footer>
-    
-</body>
-body{
-  font-family: sans-serif;
-  margin: 0;
-  background-color: purple;
-  
-}
-header {
-    background-color: #f51202;
-    display: flex;
-    justify-content: flex-end;
-}
-/*Зроби цей сайт красивим 😉*/
-.uia {
-    display: flex;
-    
-}
-.li {
-    background-color: blue;
-}
-.k {
+    footer {
     background-color: red;
-}
-.g {
-    background-color: brown;
-}
-.n {
-    background-color: yellow;
-}
-.o {
-    background-color: orange;
-}
-.m {
-    background-color: green;
-}
-.z {
-    background-color: purple;
-}
-
-</html>
+    
+  
