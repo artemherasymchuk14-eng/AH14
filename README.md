@@ -3,7 +3,8 @@
 <html>       
     </main>
     <h1 class="li">всім привіт</h1>
-    <img src=: <img alt="image" file:///C:/Users/user/Desktop/%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F_viber_2026-01-10_18-11-28-752.jpg
+    <img src=: <img alt="image" ![зображення_viber_2026-01-10_18-11-28-752](https://github.com/user-attachments/assets/5a2cf059-8422-41cc-9aa4-6247cd002501)
+
 ;
     <h2 class="k">це проект про мене на коді html</h2>
     <h2 class="g">я Артем мені 9 років</h2>
