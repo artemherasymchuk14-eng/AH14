@@ -10,11 +10,8 @@
       <h1>про мене</h1>  
     </header>
     <main>
-    <nav>
-     <ul>
-       <li class="uia"><a class="menu" href="/">головна</a></li>
-     </ul>   
-    </nav>
+    
+   
     </main>
     <h1 class="li">всім привіт</h1>
     <h2 class="k">це проект про мене на коді html</h2>
