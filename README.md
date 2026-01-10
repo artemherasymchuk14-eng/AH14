@@ -1,5 +1,5 @@
 # AH14
-<html lang=: uk;>
+<html lang=: ukraine;>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -25,3 +25,4 @@
     <h2>раніше навчався у скретч</h2>   
 
 
+<\html>
