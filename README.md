@@ -3,7 +3,7 @@
 <html>       
     </main>
     <h1 class="li">всім привіт</h1>
-    <img src=: <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/8023acea-208d-42fd-a196-6ff6678e7e04" />
+    <img src=: <img alt="image" src="https://github.com/user-attachments/assets/8023acea-208d-42fd-a196-6ff6678e7e04" />
 ;
 ;
     <h2 class="k">це проект про мене на коді html</h2>
