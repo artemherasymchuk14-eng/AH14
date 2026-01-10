@@ -3,7 +3,7 @@
 <html>       
     </main>
     <h1 class="li">всім привіт</h1>
-    <img src=: "file:///C:/Users/user/Desktop/%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F_viber_2026-01-10_18-11-28-752.jpg";
+    <img src=: C:\Users\user\Desktop\зображення_viber_2026-01-10_18-11-28-486.jpg;
     <h2 class="k">це проект про мене на коді html</h2>
     <h2 class="g">я Артем мені 9 років</h2>
     <h2 class="n">вчусь у 4-Б класі Чудельського ліцею</h2>
