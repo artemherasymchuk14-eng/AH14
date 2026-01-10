@@ -20,7 +20,7 @@
     <h2 class="m">люблю їсти пельмені піцу суші</h2>
     <h2 class="z">у мене є сестра маряна</h2>
     <h2>люблю грати в компютерні ігри</h2>
-    <h2>граю в ігри наприклад Roblox,call of duty,brawl stars,pupg.<\h2>
+    <h2>граю в ігри наприклад Roblox,call of duty,brawl stars,pupg.
     <h2>раніше працював на scratch</h2>
     <h2>прошов скреч повністю</h2>    
     <footer>
